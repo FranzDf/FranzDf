@@ -6,7 +6,7 @@
 
 <p align="center">
   Broke Protocol &nbsp;·&nbsp; Content Creator
-  Garry's mod - &nbsp;·&nbsp; Content Creator
+  Garry's mod -  Content Creator
 </p>
 
 <br>
